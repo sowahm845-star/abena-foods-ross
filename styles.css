@@ -1,0 +1,46 @@
+/* ===== Abena Foods styles ===== */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* TASK 5a: change these brand colours to suit your client */
+:root {
+  --brand: #8B2E16;   /* deep palm-oil red */
+  --accent: #E8A317;  /* gold */
+  --ink: #1D1D1D;     /* body text */
+  --paper: #FFFDF8;   /* background */
+  --radius: 0.5rem;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+img { max-width: 100%; height: auto; display: block; }
+.container { width: min(100% - 2rem, 70rem); margin-inline: auto; }
+
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; z-index: 10; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.site-header { display: flex; flex-direction: column; gap: .5rem; padding: 1rem 0; }
+.brand { margin: 0; color: var(--brand); font-size: 1.75rem; }
+nav a { color: var(--brand); font-weight: 600; padding: .5rem 0; display: inline-block; }
+nav a[aria-current="page"] { border-bottom: 3px solid var(--accent); }
+
+.hero { padding: 2rem 0; }
+.button { display: inline-block; background: var(--brand); color: #fff; padding: .75rem 1.25rem;
+          border-radius: var(--radius); text-decoration: none; font-weight: 600; margin: .25rem .5rem .25rem 0; }
+.button-light { background: #fff; color: var(--brand); border: 2px solid var(--brand); }
+.card { background: #fff; border: 1px solid #E6E0D4; border-radius: var(--radius); padding: 1rem; }
+footer { border-top: 1px solid #DDD; margin-top: 2rem; padding: 1.5rem 0; font-size: .95rem; }
+
+/* TASK 5b: type the Flexbox navigation rule here */
+
+
+/* TASK 5c: type the Grid rule for the cards here */
+
+
+/* TASK 5d: type the media query for bigger screens here */
+
